@@ -1,0 +1,204 @@
+:root {
+  --border-color: #000000;
+  --surface-color: #ffffff;
+  --text-color: #000000;
+  --offset: 200px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+body {
+  min-height: 100vh;
+  color: whitesmoke;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif, sans-serif;
+  background-color: rgb(180, 72, 108);
+  left: 1%;
+  min-width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: palevioletred;
+}
+
+a:hover {
+  color: blue;
+}
+nav {
+  position: relative;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  word-spacing: 4rem;
+  font-size: 1.2rem;
+  margin: 0 auto;
+}
+
+nav a:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid blue;
+  outline-offset: 2px;
+
+  position: relative;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  margin: 0 auto;
+}
+/* Main cont
+/* Main container */
+
+.p1,
+.p2 {
+  position: relative;
+  display: inline-block;
+  width: 20vw;
+  left: 1%;
+  height: 10vh;
+  min-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-size: 2rem;
+  margin: 0;
+  padding: 0.5rem;
+  left: 1%;
+  min-width: 100%;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  left: 1%;
+  position: relative;
+}
+
+th,
+td {
+  border: 1px solid var(--border-color);
+  padding: 8px;
+  text-align: left;
+}
+
+thead {
+  background-color: var(--surface-color);
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 30px;
+  left: 1%;
+  position: relative;
+  margin-bottom: 30px;
+  margin-top: 80px;
+}
+
+footer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px 24px;
+  padding: 20px;
+  color: palevioletred;
+  background-color: whitesmoke;
+}
+
+footer > * {
+  margin: 0;
+  color: palevioletred;
+}
+
+textarea {
+  left: 1%;
+  position: relative;
+  padding: 8px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  resize: vertical;
+}
+
+@media (min-width: 220px) and (max-width: 768px) {
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-size: 1.5rem;
+  }
+
+  p1,
+  p2 {
+    font-size: 0.9rem;
+  }
+
+  body {
+    min-height: 100vh;
+    color: whitesmoke;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif, sans-serif;
+    background-color: rgb(180, 72, 108);
+    left: 1%;
+    min-width: 100%;
+  }
+  nav {
+    word-spacing: 2rem;
+    font-size: 1rem;
+  }
+
+  nav a:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid blue;
+    outline-offset: 2px;
+
+    position: relative;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    margin: 0 auto;
+  }
+
+  nav a {
+    text-decoration: none;
+    color: palevioletred;
+  }
+
+  a:hover {
+    color: blue;
+  }
+
+  footer {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px 24px;
+    padding: 20px;
+    color: palevioletred;
+    background-color: whitesmoke;
+  }
+
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    left: 1%;
+    position: relative;
+  }
+}
